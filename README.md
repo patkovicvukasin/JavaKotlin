@@ -51,6 +51,11 @@ These projects demonstrate:
 - differences in event handling (Java anonymous class vs. Kotlin lambda)
 - functional equivalence despite syntactic differences
 
+
+Author 
+
 Vukašin Patković
+
 Seminarski rad D
+
 Faculty of Sciences, University of Novi Sad
