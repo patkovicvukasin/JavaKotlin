@@ -3,6 +3,7 @@ JavaKotlin – Android UI Comparison
 This repository contains two simple Android projects that demonstrate how the same user interface can be implemented in two different programming languages: Java and Kotlin. \
 The projects were created as part of a seminar paper focused on comparing UI implementations and analyzing their equivalence.
 
+
 Repository Structure
 
 The repository includes two separate Android applications:
@@ -17,6 +18,7 @@ MyKotlinApplication – The same UI implemented using Kotlin
 
 Both applications use an identical XML layout with basic UI components (TextView, EditText, Spinner, CheckBox, Button) to ensure consistent comparison.
 
+
 How to Download the Repository
 
 You can download the repository in two ways:
@@ -28,6 +30,7 @@ Click Code → Download ZIP, then extract the archive.
 
 If you are using Git:
 git clone https://github.com/patkovicvukasin/javakotlin.git
+
 
 How to Run the Projects
 
@@ -41,6 +44,7 @@ How to Run the Projects
 
 Both projects behave the same, but are implemented using different languages.
 
+
 Purpose of the Projects
 
 These projects demonstrate:
@@ -52,10 +56,9 @@ These projects demonstrate:
 - functional equivalence despite syntactic differences
 
 
+
 Author 
 
 Vukašin Patković
-
 Seminarski rad D
-
 Faculty of Sciences, University of Novi Sad
